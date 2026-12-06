@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" = "Sahulat Home">
+        <span class="logo-dot"></span>
+        <span class="logo-text">Sahulat</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#services" class="nav-link active">Services</a>
+        <a href="#providers" class="nav-link">Providers</a>
+        <a href="#bookings" class="nav-link">My Bookings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 class="hero-title">Trusted Home &amp; Everyday Services at Your Doorstep</h1>
+        <p class="hero-subtitle">
+          Book verified electricians, plumbers, doctors, tutors, and pay household bills in one place.
+        </p>
+
+        <!--Search Box  -->
+          <label for="service-search" class="sr-only">Search for a service or area</label>
+          <input
+            type="text"
+            id="service-search"
+            class="search-input"
+            placeholder="Search plumber, AC repair, tutor, or area...">
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 4 Service Category Cards -->
+    <section id="services" class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Explore Services</h2>
+          <p class="section-desc">Choose a category to find verified professionals near you.</p>
+        </div>
+
+        <div class="category-grid">
+          <!-- Card 1: Home Services -->
+          <div class="category-card">
+            <div class="card-icon icon-green" >🏠</div>
+            <h3 class="card-title">Home Services</h3>
+            <p class="card-text">Electricians, plumbers, AC technicians, carpenters, and deep cleaning.</p>
+          </div>
+
+          <!-- Card 2: Health -->
+          <div class="category-card">
+            <div class="card-icon icon-blue" >🩺</div>
+            <h3 class="card-title">Health</h3>
+            <p class="card-text">Book clinic appointments, home nursing care, and lab sample collection.</p>
+
+          </div>
+
+          <!-- Card 3: Bills & Top-ups -->
+          <div class="category-card">
+            <div class="card-icon icon-green" >💳</div>
+            <h3 class="card-title">Bills &amp; Top-ups</h3>
+            <p class="card-text">Pay electricity, gas, internet bills, and instant mobile load seamlessly.</p>
+          </div>
+
+          <!-- Card 4: Education -->
+          <div class="category-card">
+            <div class="card-icon icon-blue">📚</div>
+            <h3 class="card-title">Education</h3>
+            <p class="card-text">Experienced home and online tutors for school, college, and skill courses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text footer-logo">Sahulat</span>
+        <p class="footer-tagline">One app for everyday Pakistani households.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Home Services</a>
+        <a href="#providers">Providers</a>
+        <a href="#bookings">My Bookings</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
